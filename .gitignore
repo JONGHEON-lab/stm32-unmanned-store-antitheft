@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+Python/data/
+Python/logs/
+Python/evidence/
+.setup-logs/
+
+# STM32CubeIDE build output
+Firmware/**/Debug/
+Firmware/**/Release/
+
+# OS / shortcuts
+*.lnk
+Thumbs.db
+.DS_Store
