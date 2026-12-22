@@ -3,6 +3,12 @@
 STM32F103RB 보드와 HX711 로드셀 3채널로 진열대 상품 무게를 감시하고,
 PC 관리자 프로그램(Python/Tkinter)에서 결제·재고·경보·사건 이력을 관리하는 무인매장 도난방지 프로젝트입니다.
 
+## 시연영상
+
+[![시연영상 보기](https://img.youtube.com/vi/rpaCVQjjGZE/hqdefault.jpg)](https://youtu.be/rpaCVQjjGZE)
+
+▶ [YouTube에서 시연영상 보기](https://youtu.be/rpaCVQjjGZE)
+
 ## 구성
 
 | 폴더 | 내용 |
